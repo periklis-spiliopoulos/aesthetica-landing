@@ -2,10 +2,10 @@
 
 Static bilingual product and legal site for OmniDerma Aesthetica:
 
-- https://omniderma-aesthetica.com/
-- https://omniderma-aesthetica.com/legal/
-- https://omniderma-aesthetica.com/terms/
-- https://omniderma-aesthetica.com/privacy/
+- https://www.omniderma-aesthetica.com/
+- https://www.omniderma-aesthetica.com/legal/
+- https://www.omniderma-aesthetica.com/terms/
+- https://www.omniderma-aesthetica.com/privacy/
 
 The landing page includes English/Greek switching, authentic app screenshots,
 feature and safety information, and links to the App Store, Google Play, and the legal pages.
@@ -36,10 +36,10 @@ Import the Git repository into Vercel. The included `vercel.json` selects the
 Other framework preset and publishes only `public/`. No build command or
 environment variables are required.
 
-After deployment, add both domains in Project Settings > Domains:
+Keep the existing production routing in Project Settings > Domains.
 
-- `omniderma-aesthetica.com` — primary
-- `www.omniderma-aesthetica.com` — redirect to the primary domain
+- `www.omniderma-aesthetica.com` — primary
+- `omniderma-aesthetica.com` — permanent redirect to the primary domain
 
 At Namecheap, keep the existing DNS provider unless you intentionally want to
 move all DNS management to Vercel. Add the exact DNS records displayed by the

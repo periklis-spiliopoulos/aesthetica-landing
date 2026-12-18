@@ -50,9 +50,9 @@ In the Vercel project, open **Settings > Domains** and add:
 1. `omniderma-aesthetica.com`
 2. `www.omniderma-aesthetica.com`
 
-Keep `omniderma-aesthetica.com` as the primary production domain because the
-canonical URLs and sitemap already use it. Configure the `www` domain to
-redirect to `omniderma-aesthetica.com` in the Vercel Domains screen.
+Keep `www.omniderma-aesthetica.com` as the primary production domain. Preserve
+the existing permanent redirect from `omniderma-aesthetica.com` to
+`www.omniderma-aesthetica.com` in the Vercel Domains screen.
 
 Vercel will display the exact DNS record required for each hostname. Copy those
 values rather than relying on an old generic Vercel IP or CNAME from a tutorial.
@@ -77,21 +77,24 @@ after DNS validation.
 
 ## 5. Final checks
 
-Confirm:
+Confirm that each canonical URL returns HTTP 200 without a redirect.
 
-- `https://omniderma-aesthetica.com/`
-- `https://omniderma-aesthetica.com/legal/`
-- `https://omniderma-aesthetica.com/terms/`
-- `https://omniderma-aesthetica.com/privacy/`
-- `https://www.omniderma-aesthetica.com/terms/` redirects to the non-www domain
-- English/Greek switching works
-- mobile layout works
-- `robots.txt` points to the correct sitemap
-- browser certificate is valid
+- `https://www.omniderma-aesthetica.com/`
+- `https://www.omniderma-aesthetica.com/legal/`
+- `https://www.omniderma-aesthetica.com/terms/`
+- `https://www.omniderma-aesthetica.com/privacy/`
 
-Then add these absolute links to the Aesthetica app:
+Check redirects and site behavior.
+
+- `https://omniderma-aesthetica.com/terms/` redirects to `https://www.omniderma-aesthetica.com/terms/`.
+- Append `index.html?ref=test` to each canonical URL. Expect one HTTP 308 redirect to the directory URL with `?ref=test` intact.
+- `robots.txt` points to `https://www.omniderma-aesthetica.com/sitemap.xml`, which lists the four canonical URLs above.
+- English/Greek switching and the mobile layout work.
+- The browser certificate is valid.
+
+Use the following canonical URLs for references to the legal documents.
 
 ```text
-https://omniderma-aesthetica.com/terms/
-https://omniderma-aesthetica.com/privacy/
+https://www.omniderma-aesthetica.com/terms/
+https://www.omniderma-aesthetica.com/privacy/
 ```

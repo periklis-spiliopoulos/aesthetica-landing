@@ -2,7 +2,7 @@ document.documentElement.classList.add('js');
 
 const copy = {
   en: {
-    metaTitle: 'OmniDerma Aesthetica — Calm skincare, built around you',
+    metaTitle: 'OmniDerma: Aesthetica — Personalized Skincare Routine App',
     metaDescription: 'Aesthetica is your calm, personalized skincare companion for daily routines, thoughtful product guidance, and steady progress.',
     skipContent: 'Skip to content', navInside: 'Inside the app', navWhy: 'Why Aesthetica', navLegal: 'Legal', navDownload: 'Get the app',
     heroEyebrow: 'YOUR SKINCARE, MADE PERSONAL',

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://omniderma-aesthetica.com/sitemap.xml
+Sitemap: https://www.omniderma-aesthetica.com/sitemap.xml
